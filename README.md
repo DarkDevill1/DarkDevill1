@@ -53,6 +53,7 @@ A stepper-driven robotic arm with closed-loop position feedback.
 ## 📫 Contact
 
 - 🌐 [bclient.tech](https://bclient.tech)
+- ✉️ [ahmed.hassan@bclient.tech](mailto:ahmed.hassan@bclient.tech)
 - 📍 Alexandria, Egypt
 
 ---

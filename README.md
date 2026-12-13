@@ -2,26 +2,24 @@
 
 **Engineering student from Alexandria, Egypt** — studying computer vision and digital control, and building practical Arabic-first apps and embedded systems on the side.
 
-أهلاً! أنا أحمد، طالب هندسة من الإسكندرية، بشتغل على تطبيقات عربية عملية وأنظمة مدمجة ورؤية حاسوب.
-
 ---
 
 ## 🚀 Featured Projects
 
-### 🥗 سعراتي — Sa3rati
+### 🥗 Sa3rati
 A fully **offline Arabic calorie & protein tracker** for Android (real APK, not a web page).
 - **17,100 foods** with Egyptian colloquial names and 72,000+ aliases, stored on-device in SQLite
-- Free-text Arabic parser — type `صدر فراخ مشوي 200 جم و رز 250 جم` or even `وركين فراخ وطبق صغير مكرونة` and it understands
+- Free-text Arabic parser — type a meal the way you would say it out loud — quantities, duals, fractions and all — and it understands
 - Daily log, weekly report (Sat–Fri), end-of-day reminder, JSON backup — **no account, no internet, no tracking**
 - `Capacitor` · `TypeScript` · `SQLite`
 
-### 📸 صوّر أكلك — SpotYourFood
+### 📸 SpotYourFood
 **Photo-to-calories web app**: snap a meal, AI identifies the foods and estimates grams, calories, and protein; edit anything before saving it to your day log.
 - Arabic RTL interface, installable PWA, works offline after first load
 - Live demo: [darkdevill1.github.io/SpotYourFoodv1.1](https://darkdevill1.github.io/SpotYourFoodv1.1/)
 - `JavaScript` · `Gemini Vision API` · `PWA`
 
-### 🖼️ ترميم الصور القديمة — Old Photo Restoration
+### 🖼️ Old Photo Restoration
 Restore faded family photos **entirely on-device**: fade correction, yellow/sepia removal, B&W colorization estimate, scratch and noise reduction, before/after slider, PNG export. No uploads, no account.
 - `JavaScript` · `Canvas API`
 
@@ -50,7 +48,7 @@ A stepper-driven robotic arm with closed-loop position feedback.
 
 - PID tuning on real hardware (the robotic arm)
 - Deeper computer vision — from geometry to learning-based methods
-- Shipping polished Arabic products people actually use every day
+- Shipping polished products people actually use every day
 
 ## 📫 Contact
 

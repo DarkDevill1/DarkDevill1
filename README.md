@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Hassan 👋
 
-**Engineering student from Alexandria, Egypt** — studying computer vision and digital control, and building practical Arabic-first apps and embedded systems on the side.
+**Engineering student** — studying computer vision and digital control, and building practical Arabic-first apps and embedded systems on the side.
 
 ---
 
@@ -54,7 +54,6 @@ A stepper-driven robotic arm with closed-loop position feedback.
 
 - 🌐 [ahmed.bclient.tech](https://ahmed.bclient.tech)
 - ✉️ [ahmed.hassan@bclient.tech](mailto:ahmed.hassan@bclient.tech)
-- 📍 Alexandria, Egypt
 
 ---
 

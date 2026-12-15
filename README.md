@@ -14,16 +14,80 @@ Currently studying computer vision and digital control, tuning PID on a 4-joint 
 
 ## Featured projects
 
-| Project | What it is | Links |
-|---|---|---|
-| **[Sa3rati](https://github.com/DarkDevill1/Sa3rati)** | Offline Arabic calorie & protein tracker for Android — 17,100 foods, free-text meal parser, no account, no internet | [Download APK](https://github.com/DarkDevill1/Sa3rati/releases/latest) |
-| **[SpotYourFood](https://github.com/DarkDevill1/SpotYourFoodv1.1)** | Snap a meal photo, AI estimates foods, grams, calories and protein — Arabic RTL PWA | [Live demo](https://darkdevill1.github.io/SpotYourFoodv1.1/) |
-| **[Mizan](https://github.com/DarkDevill1/mizan)** | Offline-first money manager — accounts, budgets, goals, bills, exact integer math, PIN lock | [Live](https://darkdevill1.github.io/mizan/) · [Release](https://github.com/DarkDevill1/mizan/releases/latest) |
-| **[IronGuide](https://github.com/DarkDevill1/ironguide)** | Offline gym tracker — 347 exercises, 8 plans, PR detection, English/Arabic RTL | [Live](https://darkdevill1.github.io/ironguide/) · [Release](https://github.com/DarkDevill1/ironguide/releases/latest) |
-| **[StudyPulse](https://github.com/DarkDevill1/studypulse)** | Offline study planner — timetable, auto planner, Pomodoro, SM-2 flashcards, GPA | [Live](https://darkdevill1.github.io/studypulse/) · [Release](https://github.com/DarkDevill1/studypulse/releases/latest) |
-| **[Old Photo Restoration](https://github.com/DarkDevill1/old-photo-restoration)** | Restore and colorize faded family photos entirely on-device — no uploads | [Live](https://darkdevill1.github.io/old-photo-restoration/) |
-| **[Robotic Arm](https://github.com/DarkDevill1/robotic-arm)** | 4-joint arm, ESP32 + DRV8825 steppers + 600 P/R encoders, closed-loop PID position control | — |
-| **[Portfolio](https://ahmed.bclient.tech)** | Software + hardware portfolio — apps, sites and embedded work | [ahmed.bclient.tech](https://ahmed.bclient.tech) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/Sa3rati"><img src="assets/sa3rati.svg" alt="Sa3rati" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/Sa3rati">Sa3rati</a></b>
+<br/>
+<sub>Offline Arabic calorie &amp; protein tracker for Android — 17,100 foods, free-text meal parser, no account, no internet</sub>
+<br/><br/>
+<a href="https://github.com/DarkDevill1/Sa3rati/releases/latest"><img src="https://img.shields.io/badge/Download_APK-b45309?style=flat-square" alt="Download APK"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/SpotYourFoodv1.1"><img src="assets/spotyourfood.svg" alt="SpotYourFood" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/SpotYourFoodv1.1">SpotYourFood</a></b>
+<br/>
+<sub>Snap a meal photo, AI estimates foods, grams, calories and protein — Arabic RTL PWA</sub>
+<br/><br/>
+<a href="https://darkdevill1.github.io/SpotYourFoodv1.1/"><img src="https://img.shields.io/badge/Live_demo-0e7a5f?style=flat-square" alt="Live demo"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/mizan"><img src="assets/mizan.svg" alt="Mizan" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/mizan">Mizan</a></b>
+<br/>
+<sub>Offline-first money manager — accounts, budgets, goals, bills, exact integer math, PIN lock</sub>
+<br/><br/>
+<a href="https://darkdevill1.github.io/mizan/"><img src="https://img.shields.io/badge/Live_demo-0e7a5f?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/DarkDevill1/mizan/releases/latest"><img src="https://img.shields.io/badge/Release-1f6feb?style=flat-square" alt="Release"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/ironguide"><img src="assets/ironguide.svg" alt="IronGuide" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/ironguide">IronGuide</a></b>
+<br/>
+<sub>Offline gym tracker — 347 exercises, 8 plans, PR detection, English/Arabic RTL</sub>
+<br/><br/>
+<a href="https://darkdevill1.github.io/ironguide/"><img src="https://img.shields.io/badge/Live_demo-0e7a5f?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/DarkDevill1/ironguide/releases/latest"><img src="https://img.shields.io/badge/Release-1f6feb?style=flat-square" alt="Release"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/studypulse"><img src="assets/studypulse.svg" alt="StudyPulse" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/studypulse">StudyPulse</a></b>
+<br/>
+<sub>Offline study planner — timetable, auto planner, Pomodoro, SM-2 flashcards, GPA</sub>
+<br/><br/>
+<a href="https://darkdevill1.github.io/studypulse/"><img src="https://img.shields.io/badge/Live_demo-0e7a5f?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/DarkDevill1/studypulse/releases/latest"><img src="https://img.shields.io/badge/Release-1f6feb?style=flat-square" alt="Release"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/old-photo-restoration"><img src="assets/old-photo.svg" alt="Old Photo Restoration" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/old-photo-restoration">Old Photo Restoration</a></b>
+<br/>
+<sub>Restore and colorize faded family photos entirely on-device — no uploads</sub>
+<br/><br/>
+<a href="https://darkdevill1.github.io/old-photo-restoration/"><img src="https://img.shields.io/badge/Live_demo-0e7a5f?style=flat-square" alt="Live demo"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DarkDevill1/robotic-arm"><img src="assets/robotic-arm.svg" alt="Robotic Arm" width="84" align="left"/></a>
+<b><a href="https://github.com/DarkDevill1/robotic-arm">Robotic Arm</a></b>
+<br/>
+<sub>4-joint arm, ESP32 + DRV8825 steppers + 600 P/R encoders, closed-loop PID position control</sub>
+<br/><br/>
+<sub>ESP32 · steppers · encoders · PID</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ahmed.bclient.tech"><img src="assets/portfolio.svg" alt="Portfolio" width="84" align="left"/></a>
+<b><a href="https://ahmed.bclient.tech">Portfolio</a></b>
+<br/>
+<sub>Software + hardware portfolio — apps, sites and embedded work</sub>
+<br/><br/>
+<a href="https://ahmed.bclient.tech"><img src="https://img.shields.io/badge/Visit_site-0e7a5f?style=flat-square" alt="Visit site"/></a>
+</td>
+</tr>
+</table>
 
 <br/>
 

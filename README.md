@@ -27,19 +27,19 @@ Restore faded family photos **entirely on-device**: fade correction, yellow/sepi
 A stepper-driven robotic arm with closed-loop position feedback.
 - `ESP32` controller · `DRV8825` stepper drivers · 600 P/R quadrature encoders · PID control
 
-### 💰 [Mizan](https://github.com/DarkDevill1/money-manager)
+### 💰 [Mizan](https://github.com/DarkDevill1/mizan)
 A private, **offline-first personal money manager** PWA — no account, no server, data never leaves the device.
 - Under-5-second expense logging, accounts & transfers, budgets with warnings, savings goals, recurring bills, debts
 - Exact integer money math (no float drift), multi-currency, PIN lock, JSON backup with checksum
 - `JavaScript` · `PWA` · `On-device storage`
 
-### 🏋️ [IronGuide](https://github.com/DarkDevill1/Full-gym-app)
+### 🏋️ [IronGuide](https://github.com/DarkDevill1/ironguide)
 An **offline gym tracker & workout coach** with a 347-exercise guided library.
 - Strong-style set logging, routines, 8 curated plans, rest timer, automatic PR detection, progress charts
 - Crash-proof active workouts in IndexedDB, full English/Arabic RTL, zero dependencies
 - `JavaScript` · `IndexedDB` · `PWA`
 
-### 📚 [StudyPulse](https://github.com/DarkDevill1/study-plan-app)
+### 📚 [StudyPulse](https://github.com/DarkDevill1/studypulse)
 An **offline university study planner** — bilingual English/Arabic, installable PWA.
 - Courses & timetable, automatic study planner with missed-session rescheduling, Pomodoro timer, SM-2 flashcards
 - Markdown notes, GPA calculator, attendance tracker with safe-to-miss advisor, 35/35 tests passing

@@ -1,78 +1,54 @@
-# Hi, I'm Ahmed Hassan
+# Ahmed Hassan
 
-**Engineering student** — studying computer vision and digital control, and building practical Arabic-first apps and embedded systems on the side.
+Mechatronics & Robotics Engineering student at Alexandria University, graduating 2027. I build offline-first Arabic apps that people use every day, and the embedded systems that move real hardware.
 
----
+[Portfolio](https://ahmed.bclient.tech) · [Email](mailto:ahmed.hassan@bclient.tech)
 
-## Featured Projects
+<p align="center">
+  <a href="https://github.com/DarkDevill1/ironguide"><img src="https://raw.githubusercontent.com/DarkDevill1/ironguide/main/screenshots/home.png" width="200" alt="IronGuide: workout tracker home screen with weekly summary"></a>
+  <a href="https://github.com/DarkDevill1/studypulse"><img src="https://raw.githubusercontent.com/DarkDevill1/studypulse/main/screenshots/focus.png" width="200" alt="StudyPulse: focus timer with study statistics"></a>
+  <a href="https://github.com/DarkDevill1/mizan"><img src="https://raw.githubusercontent.com/DarkDevill1/mizan/main/screenshots/home.png" width="200" alt="Mizan: money manager home screen with balances and budgets"></a>
+</p>
 
-### Sa3rati
-A fully **offline Arabic calorie & protein tracker** for Android (real APK, not a web page).
-- **17,100 foods** with Egyptian colloquial names and 72,000+ aliases, stored on-device in SQLite
-- Free-text Arabic parser — type a meal the way you would say it out loud — quantities, duals, fractions and all — and it understands
-- Daily log, weekly report (Sat–Fri), end-of-day reminder, JSON backup — **no account, no internet, no tracking**
-- `Capacitor` · `TypeScript` · `SQLite`
+## Selected work
 
-### SpotYourFood
-**Photo-to-calories web app**: snap a meal, AI identifies the foods and estimates grams, calories, and protein; edit anything before saving it to your day log.
-- Arabic RTL interface, installable PWA, works offline after first load
-- Live demo: [darkdevill1.github.io/SpotYourFoodv1.1](https://darkdevill1.github.io/SpotYourFoodv1.1/)
-- `JavaScript` · `Gemini Vision API` · `PWA`
+**Sa3rati** — offline Arabic calorie and protein tracker for Android. 17,100 foods with Egyptian names and 72,000+ aliases, a parser that reads a meal the way you would say it out loud, and no account or internet required.
+`Capacitor` `TypeScript` `SQLite` · [APK](https://github.com/DarkDevill1/Sa3rati/releases/latest) · [Source](https://github.com/DarkDevill1/Sa3rati)
 
-### Old Photo Restoration
-Restore faded family photos **entirely on-device**: fade correction, yellow/sepia removal, B&W colorization estimate, scratch and noise reduction, before/after slider, PNG export. No uploads, no account.
-- `JavaScript` · `Canvas API`
+**4-Joint Robotic Arm** — four stepper-driven axes on an ESP32, each joint closed-loop with a DRV8825 driver, 600 P/R quadrature encoders and a PID loop, so the arm knows where it is and can prove it.
+`ESP32` `DRV8825` `Encoders` `PID` · [Source](https://github.com/DarkDevill1/robotic-arm)
 
-### 4-Joint Robotic Arm (university project)
-A stepper-driven robotic arm with closed-loop position feedback.
-- `ESP32` controller · `DRV8825` stepper drivers · 600 P/R quadrature encoders · PID control
+**IronGuide** — offline gym tracker with a 347-exercise guided library: routines, rest timer, automatic PR detection, progress charts, English and Arabic.
+`JavaScript` `IndexedDB` `PWA` · [Live](https://darkdevill1.github.io/ironguide/) · [Source](https://github.com/DarkDevill1/ironguide)
 
-### [Mizan](https://github.com/DarkDevill1/mizan)
-A private, **offline-first personal money manager** PWA — no account, no server, data never leaves the device.
-- Under-5-second expense logging, accounts & transfers, budgets with warnings, savings goals, recurring bills, debts
-- Exact integer money math (no float drift), multi-currency, PIN lock, JSON backup with checksum
-- `JavaScript` · `PWA` · `On-device storage`
+**StudyPulse** — offline university study planner: timetable, automatic rescheduling of missed sessions, Pomodoro timer, SM-2 flashcards, GPA and attendance tracking.
+`JavaScript` `IndexedDB` `PWA` · [Live](https://darkdevill1.github.io/studypulse/) · [Source](https://github.com/DarkDevill1/studypulse)
 
-### [IronGuide](https://github.com/DarkDevill1/ironguide)
-An **offline gym tracker & workout coach** with a 347-exercise guided library.
-- Strong-style set logging, routines, 8 curated plans, rest timer, automatic PR detection, progress charts
-- Crash-proof active workouts in IndexedDB, full English/Arabic RTL, zero dependencies
-- `JavaScript` · `IndexedDB` · `PWA`
+**Mizan** — offline-first money manager: five-second expense logging, budgets with warnings, savings goals, bills and debts, exact integer money math, PIN lock and checksummed backups.
+`JavaScript` `PWA` · [Live](https://darkdevill1.github.io/mizan/) · [Source](https://github.com/DarkDevill1/mizan)
 
-### [StudyPulse](https://github.com/DarkDevill1/studypulse)
-An **offline university study planner** — bilingual English/Arabic, installable PWA.
-- Courses & timetable, automatic study planner with missed-session rescheduling, Pomodoro timer, SM-2 flashcards
-- Markdown notes, GPA calculator, attendance tracker with safe-to-miss advisor, 35/35 tests passing
-- `JavaScript` · `IndexedDB` · `PWA`
+**Old Photo Restoration** — restores faded family photos in the browser: fade and sepia correction, colourisation estimate, scratch and noise reduction, before/after slider and PNG export, with no uploads.
+`JavaScript` `Canvas API` · [Live](https://darkdevill1.github.io/old-photo-restoration/) · [Source](https://github.com/DarkDevill1/old-photo-restoration)
 
----
+Earlier work: [SpotYourFood](https://darkdevill1.github.io/SpotYourFoodv1.1/) (photo-to-calories PWA) and [video-downloader](https://github.com/DarkDevill1/video-downloader) (Python).
 
-## Skills & Tools
+## Toolbox
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+|  |  |
+| --- | --- |
+| **Apps** | TypeScript, JavaScript, Capacitor, SQLite, IndexedDB, service workers |
+| **Embedded and control** | ESP32, Arduino, DRV8825 stepper drive, quadrature encoders, PID and digital control loops |
+| **Vision and data** | Python, OpenCV, camera models, two-view geometry, stereo block matching |
+| **Interfaces** | Arabic RTL by default, offline-first storage, installable PWAs |
 
-- **Computer vision** — camera models, two-view geometry, stereo vision, block matching (SAD/SSD/NCC)
-- **Embedded & control** — ESP32/Arduino, stepper control, encoders, PID, digital controllers (Tustin, pole-zero matching)
-- **App development** — Arabic RTL interfaces, offline-first design, on-device databases
+## Education
 
-## Currently Learning
-
-- PID tuning on real hardware (the robotic arm)
-- Deeper computer vision — from geometry to learning-based methods
-- Shipping polished products people actually use every day
+BSc Mechatronics and Robotics Engineering, Alexandria University, 2027. Graduation project: an automated recycling sorting line — conveyor, vision and a robotic arm under PLC control; I lead the five-person team on design and control.
 
 ## Contact
 
-- [ahmed.bclient.tech](https://ahmed.bclient.tech)
-- [ahmed.hassan@bclient.tech](mailto:ahmed.hassan@bclient.tech)
+[ahmed.bclient.tech](https://ahmed.bclient.tech) · [ahmed.hassan@bclient.tech](mailto:ahmed.hassan@bclient.tech)
 
 ---
 
-*I build tools I use myself first — if it survives my daily routine, it ships.*
+*I build tools I use myself first. If it survives my daily routine, it ships.*
